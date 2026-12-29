@@ -1,0 +1,40 @@
+/**
+ * @name Modified Amoled Theme
+ * @description A modified version of the amoled theme by REVENGE977.
+ * @version 0.0.1
+ * @author jusastronomer
+ */
+
+@font-face {
+    font-family: 'NotoColorEmoji';
+    src: url('https://cdn.jsdelivr.net/gh/googlefonts/noto-emoji@main/fonts/NotoColorEmoji.ttf') format('truetype');
+}
+
+body {
+    font-family: PlusJakartaSans, Arial, Helvetica, "NotoColorEmoji", "sans-serif" !important;
+}
+
+:root {
+    --background-color-primary: black !important;
+    --background-color-secondary: black !important;
+    --primary-background-color: black !important;
+    --secondary-background-color: black !important;
+    --modal-background-color: black !important;
+}
+
+.poster-image-NiV7O:hover{
+    cursor:pointer;
+}
+
+/* Hide specific sidebar links by route hash if rendered as <a> tags */
+[class*="nav-bar"] a[href="#/"],
+[class*="nav-bar"] a[href="#/discover"],
+[class*="nav-bar"] a[href="#/calendar"],
+[class*="nav-bar"] a[href="#/addons"] {
+    display: none !important;
+}
+
+.avatar-Aeyhr .img-jJy7G,
+[class*="avatar-"] img[src*="default_avatar.png"] {
+  display: none !important;
+}
